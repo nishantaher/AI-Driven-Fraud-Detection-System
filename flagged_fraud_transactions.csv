@@ -1,0 +1,101 @@
+TransactionID,TransactionAmount,LoginAttempts,TransactionDuration,Location,Anomaly_Score,FraudLabel
+TX001558,262.43,5,274,San Diego,-0.6637192213844633,Suspicious/Fraudulent
+TX000899,1531.31,4,62,San Diego,-0.6552377652148429,Suspicious/Fraudulent
+TX000851,23.4,4,175,El Paso,-0.6542533561824004,Suspicious/Fraudulent
+TX000395,6.3,5,283,Columbus,-0.6527902345330447,Suspicious/Fraudulent
+TX001619,108.75,4,23,Houston,-0.6479244913293202,Suspicious/Fraudulent
+TX000275,1176.28,5,174,Kansas City,-0.6475627075471199,Suspicious/Fraudulent
+TX002074,441.26,5,87,Tucson,-0.6418162196854104,Suspicious/Fraudulent
+TX001214,1192.2,5,103,Jacksonville,-0.6372801932015894,Suspicious/Fraudulent
+TX000694,733.29,5,94,Virginia Beach,-0.635137839985913,Suspicious/Fraudulent
+TX001802,331.32,5,137,Sacramento,-0.6311375218558668,Suspicious/Fraudulent
+TX000910,120.86,4,162,Colorado Springs,-0.6272495947045197,Suspicious/Fraudulent
+TX002007,28.04,5,146,Los Angeles,-0.6270922870090491,Suspicious/Fraudulent
+TX002162,10.15,5,58,Austin,-0.627077707896246,Suspicious/Fraudulent
+TX000376,1392.54,1,297,El Paso,-0.6269444952863856,Suspicious/Fraudulent
+TX000808,668.67,4,143,Detroit,-0.6225619518361543,Suspicious/Fraudulent
+TX002446,403.01,3,286,Washington,-0.6221407260213067,Suspicious/Fraudulent
+TX000686,119.3,5,22,Mesa,-0.6213724550276923,Suspicious/Fraudulent
+TX002263,15.81,4,11,Oklahoma City,-0.6204749090821303,Suspicious/Fraudulent
+TX000620,168.54,2,142,Oklahoma City,-0.6198207703005074,Suspicious/Fraudulent
+TX002424,332.06,4,221,Seattle,-0.6197560782538585,Suspicious/Fraudulent
+TX000464,302.16,5,138,Kansas City,-0.6191077364785187,Suspicious/Fraudulent
+TX000773,827.14,4,265,El Paso,-0.6180359757291891,Suspicious/Fraudulent
+TX000232,705.6,3,124,Phoenix,-0.6160814272957985,Suspicious/Fraudulent
+TX000654,1919.11,1,161,Portland,-0.6155723843891305,Suspicious/Fraudulent
+TX000455,611.11,4,282,Detroit,-0.6149664474951694,Suspicious/Fraudulent
+TX000509,127.0,5,68,Nashville,-0.6141101968475492,Suspicious/Fraudulent
+TX000148,514.95,5,142,New York,-0.6138258683798302,Suspicious/Fraudulent
+TX001043,180.65,5,38,Charlotte,-0.61294247407414,Suspicious/Fraudulent
+TX000954,119.95,5,47,Philadelphia,-0.6119892572675328,Suspicious/Fraudulent
+TX000994,29.91,3,43,Philadelphia,-0.6102846804524,Suspicious/Fraudulent
+TX002311,176.52,5,94,San Diego,-0.6089266322377849,Suspicious/Fraudulent
+TX002331,69.38,2,280,Detroit,-0.6070159760684422,Suspicious/Fraudulent
+TX002150,1250.94,2,107,Columbus,-0.6060064131452865,Suspicious/Fraudulent
+TX001058,83.07,4,291,Miami,-0.6054940611062887,Suspicious/Fraudulent
+TX000838,39.21,4,245,Miami,-0.6049895617897589,Suspicious/Fraudulent
+TX000267,66.9,4,129,Charlotte,-0.6040358239519218,Suspicious/Fraudulent
+TX000467,445.41,3,235,Fresno,-0.6039702122511122,Suspicious/Fraudulent
+TX001315,30.87,1,295,Fresno,-0.6033281613388176,Suspicious/Fraudulent
+TX001985,1512.99,1,50,Philadelphia,-0.6032004116954961,Suspicious/Fraudulent
+TX001734,238.54,4,12,Indianapolis,-0.6031283852330711,Suspicious/Fraudulent
+TX000415,83.5,5,91,Dallas,-0.6027562910975721,Suspicious/Fraudulent
+TX000793,253.55,5,85,Jacksonville,-0.6018366896481084,Suspicious/Fraudulent
+TX001732,1.93,5,175,Chicago,-0.6008027929026586,Suspicious/Fraudulent
+TX001852,167.92,2,136,Memphis,-0.6003104316251117,Suspicious/Fraudulent
+TX001137,341.67,5,96,Omaha,-0.5995352019497522,Suspicious/Fraudulent
+TX001797,1135.8,1,250,San Diego,-0.5983551082968281,Suspicious/Fraudulent
+TX002160,624.0,5,132,Houston,-0.5982528588472579,Suspicious/Fraudulent
+TX001888,74.11,4,71,Virginia Beach,-0.597272539753556,Suspicious/Fraudulent
+TX000147,973.39,1,296,Sacramento,-0.5969748560577834,Suspicious/Fraudulent
+TX001585,434.17,5,148,Atlanta,-0.5969318360176386,Suspicious/Fraudulent
+TX001122,303.97,5,77,Fort Worth,-0.5969290465176875,Suspicious/Fraudulent
+TX000589,178.88,4,93,Dallas,-0.5963486827712345,Suspicious/Fraudulent
+TX001775,17.79,5,162,Jacksonville,-0.5963263650045524,Suspicious/Fraudulent
+TX000917,337.73,4,107,San Antonio,-0.5957636198017783,Suspicious/Fraudulent
+TX001439,1831.02,1,83,Columbus,-0.5954896568697742,Suspicious/Fraudulent
+TX002125,737.46,4,75,Albuquerque,-0.5942947166863772,Suspicious/Fraudulent
+TX001885,451.31,5,166,Fort Worth,-0.593912888134786,Suspicious/Fraudulent
+TX000962,353.59,5,109,New York,-0.5928244341596519,Suspicious/Fraudulent
+TX001310,470.96,2,124,Indianapolis,-0.5926648514455916,Suspicious/Fraudulent
+TX001255,142.19,4,27,Houston,-0.5912698931181501,Suspicious/Fraudulent
+TX000692,25.94,5,211,San Jose,-0.5912283892160144,Suspicious/Fraudulent
+TX000492,505.19,5,128,Kansas City,-0.5895960246282393,Suspicious/Fraudulent
+TX002103,122.85,3,127,Seattle,-0.58957621903668,Suspicious/Fraudulent
+TX001284,170.19,5,156,Los Angeles,-0.5891963939465273,Suspicious/Fraudulent
+TX001652,18.25,1,18,Kansas City,-0.5890929662654881,Suspicious/Fraudulent
+TX002054,58.32,4,275,Louisville,-0.5886187142887587,Suspicious/Fraudulent
+TX000027,246.93,5,158,Miami,-0.5881961966231123,Suspicious/Fraudulent
+TX000815,317.47,1,16,Sacramento,-0.5877841110496105,Suspicious/Fraudulent
+TX002372,21.23,4,103,Virginia Beach,-0.5871445965398788,Suspicious/Fraudulent
+TX000341,1830.0,1,238,San Antonio,-0.5863084904723942,Suspicious/Fraudulent
+TX000594,139.57,3,263,Fort Worth,-0.5852470577026985,Suspicious/Fraudulent
+TX000805,351.99,2,45,Chicago,-0.5849858125522909,Suspicious/Fraudulent
+TX001789,1612.37,1,173,Los Angeles,-0.5848967862329849,Suspicious/Fraudulent
+TX000552,106.16,4,277,Phoenix,-0.5842625661828968,Suspicious/Fraudulent
+TX000191,1422.55,1,165,Washington,-0.5836877724018815,Suspicious/Fraudulent
+TX001364,204.7,5,95,Oklahoma City,-0.5835800935301674,Suspicious/Fraudulent
+TX000042,34.02,1,19,Philadelphia,-0.5803699534483872,Suspicious/Fraudulent
+TX001056,13.48,3,20,Las Vegas,-0.5798211216625668,Suspicious/Fraudulent
+TX000608,32.54,4,183,Oklahoma City,-0.5796881378012965,Suspicious/Fraudulent
+TX001970,146.55,5,124,Virginia Beach,-0.577541409634436,Suspicious/Fraudulent
+TX001861,11.06,3,13,Colorado Springs,-0.5765029345202316,Suspicious/Fraudulent
+TX000548,97.09,4,202,Fort Worth,-0.575865337924808,Suspicious/Fraudulent
+TX002289,336.01,4,121,Colorado Springs,-0.5749477190211226,Suspicious/Fraudulent
+TX001532,26.07,3,19,Baltimore,-0.5731701304444455,Suspicious/Fraudulent
+TX001168,838.57,1,273,Phoenix,-0.5725656146774009,Suspicious/Fraudulent
+TX001704,1294.81,1,279,Washington,-0.5723712253244606,Suspicious/Fraudulent
+TX001636,40.12,1,269,Dallas,-0.5720882869124733,Suspicious/Fraudulent
+TX001248,1647.74,1,52,Louisville,-0.5719365254062163,Suspicious/Fraudulent
+TX000092,223.85,4,55,Kansas City,-0.5719255881977949,Suspicious/Fraudulent
+TX001048,71.29,2,55,Chicago,-0.5718306721221867,Suspicious/Fraudulent
+TX002358,361.38,3,71,Milwaukee,-0.5711101385197913,Suspicious/Fraudulent
+TX001162,484.3,3,230,Boston,-0.5693228615069095,Suspicious/Fraudulent
+TX000062,263.99,2,227,Dallas,-0.5692363132620561,Suspicious/Fraudulent
+TX000357,121.82,3,123,Colorado Springs,-0.5689021898019081,Suspicious/Fraudulent
+TX000666,152.18,4,176,Los Angeles,-0.5680492243629376,Suspicious/Fraudulent
+TX002282,589.89,3,213,Jacksonville,-0.5677772934712803,Suspicious/Fraudulent
+TX002404,1493.0,1,151,Colorado Springs,-0.566706814475842,Suspicious/Fraudulent
+TX000933,76.51,4,120,Mesa,-0.5657871519253829,Suspicious/Fraudulent
+TX000672,986.81,1,127,Houston,-0.5657304146836144,Suspicious/Fraudulent
+TX000595,312.47,4,148,Milwaukee,-0.5640527741241207,Suspicious/Fraudulent
